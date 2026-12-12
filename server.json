@@ -3,7 +3,7 @@
   "name": "ai.carsjudge/carsjudge",
   "title": "CarsJudge: used car checks",
   "description": "VIN decode, car from number plate, model problems and recalls, vehicle history (US, Canada, EU)",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "websiteUrl": "https://carsjudge.ai",
   "remotes": [
     {

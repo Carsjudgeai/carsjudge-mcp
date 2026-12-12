@@ -17,6 +17,7 @@ Transport: Streamable HTTP (stateless JSON-RPC). Also as plain JSON (`GET https:
 | `model_insights` | Reliability verdict for a model and year: common problems, years to avoid, pros and cons, maintenance estimate, US recalls (NHTSA) | free |
 | `report_coverage` | What a full vehicle history report contains for this car, what it does not, and its price | free |
 | `buy_report_link` | A link where the person opens and buys the full history on carsjudge.ai. The assistant never pays and never sees card details | free (the report is paid by the person) |
+| `get_report` | After the person paid through your link, the findings of their report (title checked/clean, warnings, mileage and rollback, inspections), so you can explain them | free |
 
 All tools are read-only (`readOnlyHint: true`, `destructiveHint: false`) and return `structuredContent` plus the same JSON as text. Every answer has `ok`; when a limit is reached the answer says so and gives a website link instead.
 
