@@ -15,6 +15,7 @@ Transport: Streamable HTTP (stateless JSON-RPC). Also as plain JSON (`GET https:
 | `decode_vin` | Make, model, year, trim, engine, body and where it was built, for North American, European and Asian VINs; check digit for North American VINs | free |
 | `plate_lookup` | The car and VIN behind a number plate: France, Spain, Italy, Portugal, UK, Netherlands, Poland, Romania, Greece, Denmark, Sweden, Norway, Czechia, Slovakia; US plates with their state | a few free searches per connection a day |
 | `model_insights` | Reliability verdict for a model and year: common problems, years to avoid, pros and cons, maintenance estimate, US recalls (NHTSA) | free |
+| `compare_cars` | Two to four models side by side from our verdict on each model and year: reliability, maintenance estimate, years-to-avoid flag, common problems, pros and cons, US recall count | free |
 | `report_coverage` | What a full vehicle history report contains for this car, what it does not, and its price | free |
 | `buy_report_link` | A link where the person opens and buys the full history on carsjudge.ai. The assistant never pays and never sees card details | free (the report is paid by the person) |
 | `get_report` | After the person paid through your link, the findings of their report (title checked/clean, warnings, mileage and rollback, inspections), so you can explain them | free |
